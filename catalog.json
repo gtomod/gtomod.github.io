@@ -1,0 +1,59 @@
+{
+ "name": "Grand Theft Oxygen",
+ "mods": [
+  {
+   "id": "grand-theft-oxygen",
+   "title": "Grand Theft Oxygen (the mod)",
+   "author": "The GTO Team",
+   "summary": "A zombie outbreak where the air is the cure. For your first install, take the full download from our page.",
+   "description": "<p>The zombies are allergic to our air. Every breath is killing them, unless they last long enough to evolve. Twelve modes and three quests, alone or in co-op for up to 4 players.</p><p>This is the mod with co-op, good for updates. It needs VISE 1.2.5 or newer. Our own zombie characters, skins and deep wounds aren't in it, because they are made on your PC from your own game. The full download on our page brings all of that, and VISE. Run it once, then update from here. If the notes of a version ask for the full download, take that one.</p>",
+   "categories": [
+    "Scripts"
+   ],
+   "tags": [
+    "zombies",
+    "game modes"
+   ],
+   "requires": [
+    "VISE 1.2.5 or newer",
+    "Our full download once, for the characters, skins and deep wounds"
+   ],
+   "thumbnails": [
+    "social-preview.png"
+   ],
+   "homepage": "https://github.com/gtomod/gtomod",
+   "version": "1.8.2",
+   "download_url": "files/Grand-Theft-Oxygen-v1.8.2-for-Tequila.zip",
+   "sha256": "00b4d8d783a73a769a625842b092ebfc8f34eaaa2b8a2ee5d76dec548fb8db95",
+   "size": 26427909,
+   "versions": [
+    {
+     "version": "1.8.2",
+     "download_url": "files/Grand-Theft-Oxygen-v1.8.2-for-Tequila.zip",
+     "sha256": "00b4d8d783a73a769a625842b092ebfc8f34eaaa2b8a2ee5d76dec548fb8db95",
+     "size": 26427909,
+     "changelog": "Version 1.8.2. What is new: see the release notes on our page."
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-oxygen-full",
+   "title": "Grand Theft Oxygen (full download)",
+   "author": "The GTO Team",
+   "summary": "Start here. The mod with VISE, our characters, skins and deep wounds, and its own installer.",
+   "description": "<p>The zombies are allergic to our air. Every breath is killing them, unless they last long enough to evolve. Twelve modes and three quests, alone or in co-op for up to 4 players.</p><p>Open the page, download the zip, extract it, close the game and run <b>Install or update</b>.</p>",
+   "categories": [
+    "Scripts"
+   ],
+   "tags": [
+    "zombies",
+    "game modes"
+   ],
+   "version": "1.8.2",
+   "thumbnails": [
+    "social-preview.png"
+   ],
+   "homepage": "https://github.com/gtomod/gtomod"
+  }
+ ]
+}
